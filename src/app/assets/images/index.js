@@ -1,0 +1,37 @@
+const Images = {
+  flyers: require("./flyers-leaflets.jpg"),
+  poster: require("./poster-brochure.jpg"),
+  envelope: require("./envelopes.jpg"),
+  visiting: require("./business-visiting cards.jpg"),
+  dangles: require("./dangles.jpg"),
+  files: require("./files.jpg"),
+  folders: require("./folders.jpg"),
+  dairies: require("./diary.jpg"),
+  notepad: require("./note book-pad.jpg"),
+  letters: require("./letterhead.jpg"),
+  promotionalSticker: require("./sticker.jpg"),
+  flags: require("./flags.jpg"),
+  box: require("./boxes.jpg"),
+  booklet: require("./catalogue-booklet.jpg"),
+  labels: require("./labels.jpg"),
+  promotinalItem: require("./promitionitems.jpg"),
+  tags: require("./tags.jpg"),
+  certificate: require("./certificates.webp"),
+  receipt: require("./registers.jpg"),
+  register: require("./post card.jpg"),
+  textbooks: require("./textbooks.jpg"),
+  labelledstickers: require("./labelledstickers.jpg"),
+  greetingcards: require("./greetingcards.jpg"),
+  paperbags: require("./paperbags.jpg"),
+  journalregister: require("./journalregister.jpg"),
+  giftboxes: require("./giftboxes.jpg"),
+  magazine: require("./magazine.jpg"),
+  packagedbox: require("./packagedbox.jpg"),
+  calenders: require("./calenders.jpg"),
+  buntings: require("./buntings.jpg"),
+  cartons: require("./cartons.jpg"),
+  wobbler: require("./Wobbler.jpg")
+
+}
+
+export default Images
